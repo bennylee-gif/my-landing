@@ -6,7 +6,7 @@ export const landingContent = {
   navigation: {
     ariaLabel: '주요 메뉴',
     links: [
-      { label: '준비의 어려움', href: '#challenges' },
+      { label: '노베이스', href: '#challenges' },
       { label: '학습 흐름', href: '#flow' },
       { label: '자주 묻는 질문', href: '#faq' },
       { label: '핵심 기능', href: '#features' },
